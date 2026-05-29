@@ -1,0 +1,26 @@
+<div class="dashboard-container">
+  <h1>Dashboard</h1>
+
+  <div class="user-card">
+    <h2>Welcome, {{userid }}</h2>
+    <p>Role: {{ role }}</p>
+  </div>
+
+  <h3>Dummy Records</h3>
+
+  <table border="1">
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Amount</th>
+      <th>Category</th>
+    </tr>
+
+    <tr *ngFor="let item of records">
+      <td>{{ item.id }}</td>
+      <td>{{ item.name }}</td>
+      <td>{{ item.amount }}</td>
+      <td>{{ item.category }}</td>
+    </tr>
+  </table>
+</div>
